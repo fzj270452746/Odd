@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		28BBC6A32EB51604001321A8 /* Huoang.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 28BBC6A22EB51604001321A8 /* Huoang.xcframework */; };
+		3B74BE2A4A5F9B9766064ED0 /* Pods_Odd.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 211335500A4247F53F853554 /* Pods_Odd.framework */; };
+		FE320E772EB3A10B0021A365 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E6B2EB3A10B0021A365 /* AppDelegate.swift */; };
+		FE320E782EB3A10B0021A365 /* Odd.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FE320E722EB3A10B0021A365 /* Odd.xcdatamodeld */; };
+		FE320E792EB3A10B0021A365 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E732EB3A10B0021A365 /* SceneDelegate.swift */; };
+		FE320E7A2EB3A10B0021A365 /* OddImageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E742EB3A10B0021A365 /* OddImageModel.swift */; };
+		FE320E7B2EB3A10B0021A365 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE320E6C2EB3A10B0021A365 /* Assets.xcassets */; };
+		FE320E7D2EB3A10B0021A365 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE320E6F2EB3A10B0021A365 /* LaunchScreen.storyboard */; };
+		FE320E7E2EB3A10B0021A365 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE320E712EB3A10B0021A365 /* Main.storyboard */; };
+		FE320E802EB3A20B0021A365 /* VerdantConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E7F2EB3A20B0021A365 /* VerdantConfiguration.swift */; };
+		FE320E822EB3A20B0021A365 /* SerenitySplashController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E812EB3A20B0021A365 /* SerenitySplashController.swift */; };
+		FE320E842EB3A20B0021A365 /* CrescendoGameplayController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E832EB3A20B0021A365 /* CrescendoGameplayController.swift */; };
+		FE320E862EB3A20B0021A365 /* CrescendoGameplayController+UI.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E852EB3A20B0021A365 /* CrescendoGameplayController+UI.swift */; };
+		FE320E882EB3A20B0021A365 /* WhisperRecordsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E872EB3A20B0021A365 /* WhisperRecordsController.swift */; };
+		FE320E8A2EB3A20B0021A365 /* LuminaryGuidanceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE320E892EB3A20B0021A365 /* LuminaryGuidanceController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		211335500A4247F53F853554 /* Pods_Odd.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Odd.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		28BBC6A22EB51604001321A8 /* Huoang.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Huoang.xcframework; sourceTree = "<group>"; };
+		435C5D8EE769F70275717AEB /* Pods-Odd.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Odd.release.xcconfig"; path = "Target Support Files/Pods-Odd/Pods-Odd.release.xcconfig"; sourceTree = "<group>"; };
+		7C2FF9763533ACDF0FD166EF /* Pods-Odd.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Odd.debug.xcconfig"; path = "Target Support Files/Pods-Odd/Pods-Odd.debug.xcconfig"; sourceTree = "<group>"; };
+		FE320E502EB3A0F70021A365 /* Odd.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Odd.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE320E6B2EB3A10B0021A365 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FE320E6C2EB3A10B0021A365 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE320E6D2EB3A10B0021A365 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE320E6E2EB3A10B0021A365 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE320E702EB3A10B0021A365 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FE320E732EB3A10B0021A365 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FE320E742EB3A10B0021A365 /* OddImageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OddImageModel.swift; sourceTree = "<group>"; };
+		FE320E762EB3A10B0021A365 /* Odd.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Odd.xcdatamodel; sourceTree = "<group>"; };
+		FE320E7F2EB3A20B0021A365 /* VerdantConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerdantConfiguration.swift; sourceTree = "<group>"; };
+		FE320E812EB3A20B0021A365 /* SerenitySplashController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SerenitySplashController.swift; sourceTree = "<group>"; };
+		FE320E832EB3A20B0021A365 /* CrescendoGameplayController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrescendoGameplayController.swift; sourceTree = "<group>"; };
+		FE320E852EB3A20B0021A365 /* CrescendoGameplayController+UI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CrescendoGameplayController+UI.swift"; sourceTree = "<group>"; };
+		FE320E872EB3A20B0021A365 /* WhisperRecordsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperRecordsController.swift; sourceTree = "<group>"; };
+		FE320E892EB3A20B0021A365 /* LuminaryGuidanceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuminaryGuidanceController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE320E4D2EB3A0F70021A365 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B74BE2A4A5F9B9766064ED0 /* Pods_Odd.framework in Frameworks */,
+				28BBC6A32EB51604001321A8 /* Huoang.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F136D117C6370187E877E80D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7C2FF9763533ACDF0FD166EF /* Pods-Odd.debug.xcconfig */,
+				435C5D8EE769F70275717AEB /* Pods-Odd.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F79CECF578985170F3D4A54D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				211335500A4247F53F853554 /* Pods_Odd.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FE320E472EB3A0F70021A365 = {
+			isa = PBXGroup;
+			children = (
+				FE320E752EB3A10B0021A365 /* Odd */,
+				FE320E512EB3A0F70021A365 /* Products */,
+				F136D117C6370187E877E80D /* Pods */,
+				F79CECF578985170F3D4A54D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FE320E512EB3A0F70021A365 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E502EB3A0F70021A365 /* Odd.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE320E752EB3A10B0021A365 /* Odd */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E6B2EB3A10B0021A365 /* AppDelegate.swift */,
+				FE320E732EB3A10B0021A365 /* SceneDelegate.swift */,
+				28BBC6A22EB51604001321A8 /* Huoang.xcframework */,
+				FE320ED12EB3B2BF0021A365 /* OddModel */,
+				FE320ED22EB3B2CF0021A365 /* Serenity */,
+				FE320ED32EB3B2D80021A365 /* Crescendo */,
+				FE320ED42EB3B2DF0021A365 /* WhisperRecords */,
+				FE320ED52EB3B2E70021A365 /* LG */,
+				FE320E6C2EB3A10B0021A365 /* Assets.xcassets */,
+				FE320E6D2EB3A10B0021A365 /* Info.plist */,
+				FE320E6F2EB3A10B0021A365 /* LaunchScreen.storyboard */,
+				FE320E712EB3A10B0021A365 /* Main.storyboard */,
+				FE320E722EB3A10B0021A365 /* Odd.xcdatamodeld */,
+			);
+			path = Odd;
+			sourceTree = "<group>";
+		};
+		FE320ED12EB3B2BF0021A365 /* OddModel */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E7F2EB3A20B0021A365 /* VerdantConfiguration.swift */,
+				FE320E742EB3A10B0021A365 /* OddImageModel.swift */,
+			);
+			path = OddModel;
+			sourceTree = "<group>";
+		};
+		FE320ED22EB3B2CF0021A365 /* Serenity */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E812EB3A20B0021A365 /* SerenitySplashController.swift */,
+			);
+			path = Serenity;
+			sourceTree = "<group>";
+		};
+		FE320ED32EB3B2D80021A365 /* Crescendo */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E832EB3A20B0021A365 /* CrescendoGameplayController.swift */,
+				FE320E852EB3A20B0021A365 /* CrescendoGameplayController+UI.swift */,
+			);
+			path = Crescendo;
+			sourceTree = "<group>";
+		};
+		FE320ED42EB3B2DF0021A365 /* WhisperRecords */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E872EB3A20B0021A365 /* WhisperRecordsController.swift */,
+			);
+			path = WhisperRecords;
+			sourceTree = "<group>";
+		};
+		FE320ED52EB3B2E70021A365 /* LG */ = {
+			isa = PBXGroup;
+			children = (
+				FE320E892EB3A20B0021A365 /* LuminaryGuidanceController.swift */,
+			);
+			path = LG;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE320E4F2EB3A0F70021A365 /* Odd */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE320E662EB3A0FA0021A365 /* Build configuration list for PBXNativeTarget "Odd" */;
+			buildPhases = (
+				DBA14ED4A647FCFF4C1EFEB3 /* [CP] Check Pods Manifest.lock */,
+				FE320E4C2EB3A0F70021A365 /* Sources */,
+				FE320E4D2EB3A0F70021A365 /* Frameworks */,
+				FE320E4E2EB3A0F70021A365 /* Resources */,
+				8B9914B84D9BFFB6D178E76F /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Odd;
+			productName = Odd;
+			productReference = FE320E502EB3A0F70021A365 /* Odd.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE320E482EB3A0F70021A365 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					FE320E4F2EB3A0F70021A365 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = FE320E4B2EB3A0F70021A365 /* Build configuration list for PBXProject "Odd" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE320E472EB3A0F70021A365;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE320E512EB3A0F70021A365 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE320E4F2EB3A0F70021A365 /* Odd */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE320E4E2EB3A0F70021A365 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE320E7B2EB3A10B0021A365 /* Assets.xcassets in Resources */,
+				FE320E7D2EB3A10B0021A365 /* LaunchScreen.storyboard in Resources */,
+				FE320E7E2EB3A10B0021A365 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		8B9914B84D9BFFB6D178E76F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Odd/Pods-Odd-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Odd/Pods-Odd-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Odd/Pods-Odd-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DBA14ED4A647FCFF4C1EFEB3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Odd-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE320E4C2EB3A0F70021A365 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE320E772EB3A10B0021A365 /* AppDelegate.swift in Sources */,
+				FE320E782EB3A10B0021A365 /* Odd.xcdatamodeld in Sources */,
+				FE320E792EB3A10B0021A365 /* SceneDelegate.swift in Sources */,
+				FE320E7A2EB3A10B0021A365 /* OddImageModel.swift in Sources */,
+				FE320E802EB3A20B0021A365 /* VerdantConfiguration.swift in Sources */,
+				FE320E822EB3A20B0021A365 /* SerenitySplashController.swift in Sources */,
+				FE320E842EB3A20B0021A365 /* CrescendoGameplayController.swift in Sources */,
+				FE320E862EB3A20B0021A365 /* CrescendoGameplayController+UI.swift in Sources */,
+				FE320E882EB3A20B0021A365 /* WhisperRecordsController.swift in Sources */,
+				FE320E8A2EB3A20B0021A365 /* LuminaryGuidanceController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FE320E6F2EB3A10B0021A365 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE320E6E2EB3A10B0021A365 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FE320E712EB3A10B0021A365 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE320E702EB3A10B0021A365 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FE320E672EB3A0FA0021A365 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7C2FF9763533ACDF0FD166EF /* Pods-Odd.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Odd/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Odd and Even";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Odd.Evens;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FE320E682EB3A0FA0021A365 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 435C5D8EE769F70275717AEB /* Pods-Odd.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Odd/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Odd and Even";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Odd.Evens;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FE320E692EB3A0FA0021A365 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE320E6A2EB3A0FA0021A365 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE320E4B2EB3A0F70021A365 /* Build configuration list for PBXProject "Odd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE320E692EB3A0FA0021A365 /* Debug */,
+				FE320E6A2EB3A0FA0021A365 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE320E662EB3A0FA0021A365 /* Build configuration list for PBXNativeTarget "Odd" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE320E672EB3A0FA0021A365 /* Debug */,
+				FE320E682EB3A0FA0021A365 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		FE320E722EB3A10B0021A365 /* Odd.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FE320E762EB3A10B0021A365 /* Odd.xcdatamodel */,
+			);
+			currentVersion = FE320E762EB3A10B0021A365 /* Odd.xcdatamodel */;
+			path = Odd.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = FE320E482EB3A0F70021A365 /* Project object */;
+}

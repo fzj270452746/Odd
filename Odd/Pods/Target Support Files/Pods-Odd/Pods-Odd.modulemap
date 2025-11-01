@@ -1,0 +1,6 @@
+framework module Pods_Odd {
+  umbrella header "Pods-Odd-umbrella.h"
+
+  export *
+  module * { export * }
+}
